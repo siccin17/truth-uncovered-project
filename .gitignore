@@ -1,0 +1,46 @@
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and debug files
+*.log
+debug.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Database connection files (if they contain sensitive info)
+# Uncomment the line below if DBconnect.php contains sensitive credentials
+# DBconnect.php
+
+# Node modules (if any)
+node_modules/
+
+# Vendor directories
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Cache directories
+cache/
+tmp/
+
+# Build directories
+build/
+dist/
